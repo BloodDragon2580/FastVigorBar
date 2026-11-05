@@ -52,6 +52,8 @@ local DEFAULTS = {
 
 	showText=true,
 	showCooldown=true,
+	-- GitHub issue #1: place charge/cooldown text independently of bar theme.
+	textPosition="CENTER", -- CENTER / ABOVE / BELOW
 
 	customFull=nil,
 	customPartial=nil,
@@ -480,6 +482,26 @@ function UI:ApplyTheme()
 	self.text:SetFontObject(theme.font or "GameFontNormalSmall")
 end
 
+-- Keep the number/cooldown text readable on fully opaque themes.
+-- The label used as a drag hint moves out of the way if the text is above.
+function UI:ApplyTextPosition()
+	if not (self.frame and self.text and self.label) then return end
+	local mode = FastVigorBarDB.textPosition
+	local offset = 5
+	self.text:ClearAllPoints()
+	self.label:ClearAllPoints()
+	if mode == "ABOVE" then
+		self.text:SetPoint("BOTTOM", self.frame, "TOP", 0, offset)
+		self.label:SetPoint("BOTTOM", self.text, "TOP", 0, 3)
+	elseif mode == "BELOW" then
+		self.text:SetPoint("TOP", self.frame, "BOTTOM", 0, -offset)
+		self.label:SetPoint("BOTTOM", self.frame, "TOP", 0, 4)
+	else
+		self.text:SetPoint("CENTER", self.frame, "CENTER", 0, 0)
+		self.label:SetPoint("BOTTOM", self.frame, "TOP", 0, 4)
+	end
+end
+
 function UI:ApplyConfig(rebuild)
 	local db = FastVigorBarDB
 	if not self.frame then return end
@@ -494,6 +516,7 @@ function UI:ApplyConfig(rebuild)
 	self.text:SetShown(db.showText or db.showCooldown)
 
 	self:ApplyTheme()
+	self:ApplyTextPosition()
 
 	if rebuild then
 		self.maxSegments = 0

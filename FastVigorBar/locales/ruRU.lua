@@ -27,6 +27,13 @@ L.SHOW_TEXT_TT = "Показывает текущие/макс. заряды."
 L.SHOW_CD = "Показывать перезарядку"
 L.SHOW_CD_TT = "Показывает секунды до следующего заряда."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "Положение текста"
+L.TEXT_POSITION_TT = "Расположение текста зарядов и восстановления относительно полосы."
+L.TEXT_POSITION_CENTER = "По центру полосы"
+L.TEXT_POSITION_ABOVE = "Над полосой"
+L.TEXT_POSITION_BELOW = "Под полосой"
+
 L.SHOW_EMPTY = "Показывать пустые сегменты"
 L.SHOW_EMPTY_TT = "Скрывает пустые сегменты при отключении."
 
@@ -67,4 +74,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "Жар (наклонная полоса)"
 L.THEME_SINGLE_NEON_SHEAR      = "Неон (наклонная полоса)"
 L.THEME_SINGLE_CARBON_SHEAR    = "Карбон (наклонная полоса)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "Тайная магия (наклонная полоса)"
-

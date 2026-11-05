@@ -27,6 +27,13 @@ L.SHOW_TEXT_TT = "顯示目前 / 最大充能。"
 L.SHOW_CD = "顯示冷卻"
 L.SHOW_CD_TT = "顯示到下一次充能的秒數。"
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "文字位置"
+L.TEXT_POSITION_TT = "設定充能數值與冷卻時間文字相對於精力條的位置。"
+L.TEXT_POSITION_CENTER = "精力條中央"
+L.TEXT_POSITION_ABOVE = "精力條上方"
+L.TEXT_POSITION_BELOW = "精力條下方"
+
 L.SHOW_EMPTY = "顯示空區塊"
 L.SHOW_EMPTY_TT = "關閉時隱藏空區塊。"
 
@@ -67,4 +74,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "熱度（斜切條）"
 L.THEME_SINGLE_NEON_SHEAR      = "霓虹（斜切條）"
 L.THEME_SINGLE_CARBON_SHEAR    = "碳纖維（斜切條）"
 L.THEME_SINGLE_ARCANE_SHEAR    = "秘法（斜切條）"
-

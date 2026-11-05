@@ -30,6 +30,13 @@ FastVigorBar.L_enUS = {
 	SHOW_CD = "Show cooldown",
 	SHOW_CD_TT = "Shows seconds until the next charge.",
 
+	-- GitHub #1: text placement
+	TEXT_POSITION = "Text position",
+	TEXT_POSITION_TT = "Position charge and cooldown text relative to the bar.",
+	TEXT_POSITION_CENTER = "Centered on bar",
+	TEXT_POSITION_ABOVE = "Above bar",
+	TEXT_POSITION_BELOW = "Below bar",
+
 	-- Optional toggle
 	SHOW_EMPTY = "Show empty segments",
 	SHOW_EMPTY_TT = "If disabled, only active segments are displayed.",

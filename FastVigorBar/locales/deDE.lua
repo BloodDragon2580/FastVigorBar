@@ -32,6 +32,13 @@ L.SHOW_TEXT_TT = "Zeigt aktuelle und maximale Charges auf der Leiste an."
 L.SHOW_CD = "Cooldown anzeigen"
 L.SHOW_CD_TT = "Zeigt die verbleibenden Sekunden bis zur nächsten Aufladung."
 
+-- GitHub #1: Textposition
+L.TEXT_POSITION = "Textposition"
+L.TEXT_POSITION_TT = "Position des Aufladungs- und Cooldown-Texts relativ zur Leiste."
+L.TEXT_POSITION_CENTER = "Mittig auf der Leiste"
+L.TEXT_POSITION_ABOVE = "Oberhalb der Leiste"
+L.TEXT_POSITION_BELOW = "Unterhalb der Leiste"
+
 -- Optional
 L.SHOW_EMPTY = "Leere Segmente anzeigen"
 L.SHOW_EMPTY_TT = "Wenn deaktiviert, werden leere Segmente ausgeblendet."

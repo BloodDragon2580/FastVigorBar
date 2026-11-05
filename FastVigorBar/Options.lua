@@ -300,6 +300,24 @@ local function RegisterPanel()
 	)
 	cbCD:SetPoint("TOPLEFT",16,y); y=y-46
 
+	-- GitHub issue #1: charge and cooldown text position.
+	-- Integrated in the existing settings instead of a second panel.
+	local textPositionItems = {
+		{ value="CENTER", text=L.TEXT_POSITION_CENTER },
+		{ value="ABOVE", text=L.TEXT_POSITION_ABOVE },
+		{ value="BELOW", text=L.TEXT_POSITION_BELOW },
+	}
+	local ddTextPosition = MakeDropdown(content, L.TEXT_POSITION,
+		L.TEXT_POSITION_TT, textPositionItems,
+		function() return FastVigorBarDB.textPosition or "CENTER" end,
+		function(v)
+			FastVigorBarDB.textPosition = v
+			UI:ApplyConfig(false)
+			FastVigorBar.Update()
+		end
+	)
+	ddTextPosition:SetPoint("TOPLEFT", 0, y); y=y-70
+
 	local sScale = MakeSlider(content, L.SCALE, nil, 0.5,2.5,0.05,
 		function() return FastVigorBarDB.scale end,
 		function(v) FastVigorBarDB.scale=clamp(v,0.5,2.5); UI:ApplyConfig(false) end

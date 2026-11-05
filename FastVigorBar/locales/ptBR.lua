@@ -27,6 +27,13 @@ L.SHOW_TEXT_TT = "Mostra cargas atuais/máx."
 L.SHOW_CD = "Mostrar recarga"
 L.SHOW_CD_TT = "Mostra segundos até a próxima carga."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "Posição do texto"
+L.TEXT_POSITION_TT = "Define a posição do texto das cargas e da recarga em relação à barra."
+L.TEXT_POSITION_CENTER = "Centralizado na barra"
+L.TEXT_POSITION_ABOVE = "Acima da barra"
+L.TEXT_POSITION_BELOW = "Abaixo da barra"
+
 L.SHOW_EMPTY = "Mostrar segmentos vazios"
 L.SHOW_EMPTY_TT = "Oculta segmentos vazios quando desativado."
 
@@ -67,4 +74,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "Calor (Barra inclinada)"
 L.THEME_SINGLE_NEON_SHEAR      = "Neon (Barra inclinada)"
 L.THEME_SINGLE_CARBON_SHEAR    = "Carbono (Barra inclinada)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "Arcano (Barra inclinada)"
-

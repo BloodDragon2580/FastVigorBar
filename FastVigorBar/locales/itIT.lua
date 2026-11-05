@@ -26,6 +26,13 @@ L.SHOW_TEXT_TT="Mostra cariche attuali/max."
 L.SHOW_CD="Mostra ricarica"
 L.SHOW_CD_TT="Mostra i secondi fino alla prossima carica."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "Posizione del testo"
+L.TEXT_POSITION_TT = "Imposta la posizione del testo delle cariche e della ricarica rispetto alla barra."
+L.TEXT_POSITION_CENTER = "Al centro della barra"
+L.TEXT_POSITION_ABOVE = "Sopra la barra"
+L.TEXT_POSITION_BELOW = "Sotto la barra"
+
 L.SHOW_EMPTY="Mostra segmenti vuoti"
 L.SHOW_EMPTY_TT="Se disattivato, nasconde i segmenti vuoti."
 
@@ -66,4 +73,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "Calore (Barra inclinata)"
 L.THEME_SINGLE_NEON_SHEAR      = "Neon (Barra inclinata)"
 L.THEME_SINGLE_CARBON_SHEAR    = "Carbonio (Barra inclinata)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "Arcano (Barra inclinata)"
-

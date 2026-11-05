@@ -26,6 +26,13 @@ L.SHOW_TEXT_TT="Affiche charges actuelles/max."
 L.SHOW_CD="Afficher le temps de recharge"
 L.SHOW_CD_TT="Affiche les secondes jusqu’à la prochaine charge."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "Position du texte"
+L.TEXT_POSITION_TT = "Définit la position du texte des charges et du temps de recharge par rapport à la barre."
+L.TEXT_POSITION_CENTER = "Au centre de la barre"
+L.TEXT_POSITION_ABOVE = "Au-dessus de la barre"
+L.TEXT_POSITION_BELOW = "Sous la barre"
+
 L.SHOW_EMPTY="Afficher les segments vides"
 L.SHOW_EMPTY_TT="Si désactivé, masque les segments vides."
 
@@ -66,4 +73,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "Chaleur (Barre inclinée)"
 L.THEME_SINGLE_NEON_SHEAR      = "Néon (Barre inclinée)"
 L.THEME_SINGLE_CARBON_SHEAR    = "Carbone (Barre inclinée)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "Arcane (Barre inclinée)"
-

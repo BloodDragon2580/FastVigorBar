@@ -26,6 +26,13 @@ L.SHOW_TEXT_TT="현재/최대 충전을 표시합니다."
 L.SHOW_CD="재사용 대기 표시"
 L.SHOW_CD_TT="다음 충전까지 초를 표시합니다."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "텍스트 위치"
+L.TEXT_POSITION_TT = "충전량과 재충전 시간 텍스트를 바에 표시할 위치를 설정합니다."
+L.TEXT_POSITION_CENTER = "바 중앙"
+L.TEXT_POSITION_ABOVE = "바 위쪽"
+L.TEXT_POSITION_BELOW = "바 아래쪽"
+
 L.SHOW_EMPTY="빈 구간 표시"
 L.SHOW_EMPTY_TT="비활성화하면 빈 구간을 숨깁니다."
 
@@ -66,4 +73,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "히트 (기울어진 바)"
 L.THEME_SINGLE_NEON_SHEAR      = "네온 (기울어진 바)"
 L.THEME_SINGLE_CARBON_SHEAR    = "카본 (기울어진 바)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "비전 (기울어진 바)"
-

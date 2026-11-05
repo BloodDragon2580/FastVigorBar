@@ -26,6 +26,13 @@ L.SHOW_TEXT_TT="Muestra cargas actuales/máx."
 L.SHOW_CD="Mostrar enfriamiento"
 L.SHOW_CD_TT="Muestra segundos hasta la siguiente carga."
 
+-- Textposition: GitHub Issue #1
+L.TEXT_POSITION = "Posición del texto"
+L.TEXT_POSITION_TT = "Coloca el texto de cargas y enfriamiento respecto a la barra."
+L.TEXT_POSITION_CENTER = "Centrado en la barra"
+L.TEXT_POSITION_ABOVE = "Arriba de la barra"
+L.TEXT_POSITION_BELOW = "Debajo de la barra"
+
 L.SHOW_EMPTY="Mostrar segmentos vacíos"
 L.SHOW_EMPTY_TT="Si se desactiva, se ocultan los segmentos vacíos."
 
@@ -66,4 +73,3 @@ L.THEME_SINGLE_HEAT_SHEAR      = "Calor (Barra inclinada)"
 L.THEME_SINGLE_NEON_SHEAR      = "Neón (Barra inclinada)"
 L.THEME_SINGLE_CARBON_SHEAR    = "Carbono (Barra inclinada)"
 L.THEME_SINGLE_ARCANE_SHEAR    = "Arcano (Barra inclinada)"
-
